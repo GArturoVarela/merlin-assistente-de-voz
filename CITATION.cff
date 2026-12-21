@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Se usar o Merlin em pesquisas ou publicações, cite-o como indicado abaixo."
+title: "Merlin: assistente de voz em português para Windows"
+type: software
+version: "1.0"
+date-released: 2026-12-21
+authors:
+  - given-names: Arturo
+    family-names: Varela
+abstract: >-
+  Assistente de voz em português do Brasil para Windows. A fala é transcrita
+  localmente com Whisper (faster-whisper), a resposta é falada com voz offline
+  (Piper) e pedidos complexos são executados pelo Claude Code, que pode operar
+  o computador (PowerShell, leitura da tela, cliques e teclado) com confirmação
+  antes de ações irreversíveis. Inclui ativação pela palavra "Merlin",
+  verificação de locutor, modo ditado, leitura de PDFs, ações sobre texto
+  selecionado, tarefas em segundo plano e memória opcional no Obsidian.
+keywords:
+  - assistente de voz
+  - reconhecimento de fala
+  - Whisper
+  - síntese de voz
+  - tecnologia assistiva
+  - acessibilidade
+  - inteligência artificial
+  - Windows
+license: MIT
+repository-code: "https://github.com/GArturoVarela/merlin-assistente-de-voz"
