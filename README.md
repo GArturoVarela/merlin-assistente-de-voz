@@ -1,5 +1,7 @@
 # Merlin
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25469411.svg)](https://doi.org/10.5281/zenodo.25469411)
+
 Assistente de voz em português para Windows. **Diga "Merlin" e o pedido**, ou **segure o Ctrl direito, fale e solte**.
 
 - Comandos simples (abrir programas, sites e pastas, volume, música, rolar a página, pesquisar) rodam na hora, sem IA.
@@ -113,6 +115,9 @@ Ele pode **ler** o vault todo para responder sobre você, mas só **escreve** na
 - Cérebro: [Claude Code](https://claude.com/claude-code), da Anthropic.
 
 Os modelos e a voz são baixados pelo instalador direto das fontes originais e seguem as licenças delas.
+
+## Como citar
+VARELA, Arturo. **Merlin: assistente de voz em português para Windows**. Versão 1.0. [S. l.]: Zenodo, 2026. Programa de computador. DOI: [10.5281/zenodo.25469411](https://doi.org/10.5281/zenodo.25469411).
 
 ## Licença
 [MIT](LICENSE): pode usar, modificar e redistribuir, mantendo o aviso de licença.
