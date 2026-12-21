@@ -1,0 +1,18 @@
+# Merlin: dependências (Python 3.12, Windows)
+faster-whisper==1.2.1
+numpy
+scipy
+sounddevice==0.5.6
+SoundCard==0.4.6
+piper-tts==1.9.2
+edge-tts==7.4.2
+miniaudio==1.73
+sherpa_onnx==2.0.4
+livekit==1.3.0
+keyboard==0.13.5
+pystray==0.19.5
+pillow
+psutil
+pywin32==312
+PyAutoGUI==0.9.54
+pymupdf

@@ -1,0 +1,3 @@
+# Só para PCs com placa NVIDIA: bibliotecas CUDA para o Whisper rodar na GPU
+nvidia-cublas-cu12
+nvidia-cudnn-cu12==9.*
