@@ -1,0 +1,15 @@
+# Ambiente e modelos (baixados pelo instalar.bat)
+.venv/
+modelos/
+vozes/
+__pycache__/
+
+# Dados de cada usuário (criados ao usar)
+area/
+tarefas/
+merlin.log
+config.json
+comandos.json
+vocabulario.json
+aprendidos.json
+apps.json
