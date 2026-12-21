@@ -9,6 +9,28 @@ Assistente de voz em português para Windows. **Diga "Merlin" e o pedido**, ou *
 - A fala é transcrita **no seu PC** (Whisper) e a resposta é falada com uma voz offline (Piper).
 - Uma "ilha" flutuante no topo da tela mostra o que ele ouviu, o que está fazendo e a resposta.
 
+## Usos na educação
+
+O Merlin foi pensado também como **tecnologia assistiva e de apoio ao trabalho docente e ao estudo**. Tudo abaixo já funciona na versão atual, por voz e em português:
+
+**Para professores**
+- **Planejamento por voz:** o modo ditado digita planos de aula, relatórios, pareceres e registros enquanto você fala.
+- **Consulta a documentos:** com um edital, uma norma (BNCC, currículo, regimento) ou um texto aberto em PDF, pergunte "quais são os prazos?", "o que diz sobre avaliação?" ou "resume a seção 3".
+- **Revisão de textos:** selecione um trecho e diga "corrige isso" ou "resume isso" para revisar comunicados, atividades e enunciados.
+- **Pesquisa em segundo plano:** "pesquisa atividades sobre o Brasil Colônia para o 7º ano em segundo plano e me avisa" — o resultado fica salvo em um arquivo enquanto você faz outra coisa.
+
+**Para estudantes (modo estudo)**
+- **Perguntar ao próprio material:** com o texto ou a apostila aberta em PDF, faça perguntas sobre o conteúdo e peça explicações, resumos e exemplos.
+- **Ler em voz alta:** selecione um trecho e diga "lê isso" — útil para revisar ouvindo ou para quem tem dificuldade de leitura.
+- **Tradução:** "traduz isso" em textos em outras línguas.
+- **Memória de estudos (opcional):** com o Obsidian, o Merlin anota o que você pedir ("lembra que a prova de História é dia 12") e consulta suas notas.
+
+**Acessibilidade e inclusão digital**
+- Uso do computador **sem mouse e teclado**: abrir programas e sites, rolar páginas, controlar volume e música, fechar janelas, tudo por voz.
+- Pode ajudar **pessoas com deficiência motora ou visual**, com baixa visão ou cansaço visual, e **pessoas com pouca familiaridade com o computador**, que podem simplesmente dizer o que querem fazer.
+- O **modo silencioso** mostra as respostas só em texto, para ambientes em que a voz atrapalha, como a sala de aula ou a biblioteca.
+- A transcrição da fala é feita **no próprio computador**, sem enviar áudio para a internet.
+
 > **Aviso:** o Merlin dá ao Claude acesso ao seu PC (PowerShell, cliques, teclado e prints da tela). Ele pede confirmação antes de enviar, apagar, pagar, publicar ou mudar configurações, mas use com consciência: é um projeto pessoal, sem garantia.
 
 ## Requisitos
@@ -117,7 +139,7 @@ Ele pode **ler** o vault todo para responder sobre você, mas só **escreve** na
 Os modelos e a voz são baixados pelo instalador direto das fontes originais e seguem as licenças delas.
 
 ## Como citar
-VARELA, Arturo. **Merlin: assistente de voz em português para Windows**. Versão 1.0. [S. l.]: Zenodo, 2026. Programa de computador. DOI: [10.5281/zenodo.25469411](https://doi.org/10.5281/zenodo.25469411).
+VARELA, Arturo. **Merlin: assistente de voz em português para Windows**. Versão 1.1. [S. l.]: Zenodo, 2026. Programa de computador. DOI: [10.5281/zenodo.25469411](https://doi.org/10.5281/zenodo.25469411).
 
 ## Licença
 [MIT](LICENSE): pode usar, modificar e redistribuir, mantendo o aviso de licença.

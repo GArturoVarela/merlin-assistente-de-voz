@@ -1,29 +1,34 @@
 cff-version: 1.2.0
-message: "Se usar o Merlin em pesquisas ou publicações, cite-o como indicado abaixo."
+message: "Se usar o Merlin em aulas, pesquisas ou publicações, cite-o como indicado abaixo."
 title: "Merlin: assistente de voz em português para Windows"
 type: software
-version: "1.0"
+version: "1.1"
 date-released: 2026-12-20
 doi: 10.5281/zenodo.25469411
 authors:
   - given-names: Arturo
     family-names: Varela
 abstract: >-
-  Assistente de voz em português do Brasil para Windows. A fala é transcrita
-  localmente com Whisper (faster-whisper), a resposta é falada com voz offline
-  (Piper) e pedidos complexos são executados pelo Claude Code, que pode operar
-  o computador (PowerShell, leitura da tela, cliques e teclado) com confirmação
-  antes de ações irreversíveis. Inclui ativação pela palavra "Merlin",
-  verificação de locutor, modo ditado, leitura de PDFs, ações sobre texto
-  selecionado, tarefas em segundo plano e memória opcional no Obsidian.
+  Assistente de voz em português do Brasil para Windows, pensado como
+  tecnologia assistiva e de apoio ao trabalho docente e ao estudo. Permite
+  usar o computador sem mouse e teclado, o que favorece a acessibilidade de
+  pessoas com deficiência motora ou visual e a inclusão digital de pessoas com
+  pouca familiaridade com o computador. Para professores, oferece ditado de
+  planos de aula e registros, consulta por voz a editais, normas e textos em
+  PDF, revisão de textos e pesquisas em segundo plano; para estudantes, um
+  modo de estudo em que se fazem perguntas sobre o próprio material, leitura
+  em voz alta e tradução. A fala é transcrita localmente com Whisper
+  (faster-whisper), a resposta é falada com voz offline (Piper) e pedidos
+  complexos são executados pelo Claude Code, com confirmação antes de ações
+  irreversíveis.
 keywords:
-  - assistente de voz
-  - reconhecimento de fala
-  - Whisper
-  - síntese de voz
+  - tecnologia educacional
   - tecnologia assistiva
   - acessibilidade
-  - inteligência artificial
-  - Windows
+  - inclusão digital
+  - inteligência artificial na educação
+  - trabalho docente
+  - assistente de voz
+  - reconhecimento de fala
 license: MIT
 repository-code: "https://github.com/GArturoVarela/merlin-assistente-de-voz"
