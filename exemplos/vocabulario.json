@@ -1,0 +1,9 @@
+{
+  "_como_usar": "palavras: nomes que o Merlin deve reconhecer (vão como dica para o Whisper): ponha aqui nomes de pessoas, lugares, siglas e programas que você fala. correcoes: o que ele costuma ouvir errado -> o certo. As correções também são aprendidas por voz: 'Merlin, não foi isso, eu disse ...'.",
+  "palavras": [
+    "Merlin", "Steam", "Discord", "Spotify", "WhatsApp", "YouTube", "Chrome", "PowerShell", "Claude"
+  ],
+  "correcoes": {
+    "estingue": "Steam"
+  }
+}

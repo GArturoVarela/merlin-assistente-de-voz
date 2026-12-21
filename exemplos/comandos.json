@@ -1,0 +1,51 @@
+{
+  "_explicacao": "Apelidos que o Merlin abre na hora, sem chamar a IA. Diga 'abre <apelido>'. Programas que não estão aqui são achados pelo nome no menu Iniciar. Edite à vontade.",
+
+  "programas": {
+    "navegador": "Google Chrome",
+    "chrome": "Google Chrome",
+    "edge": "Microsoft Edge",
+    "zap": "WhatsApp",
+    "whatsapp": "WhatsApp",
+    "musica": "Spotify",
+    "spotify": "Spotify",
+    "word": "Word",
+    "excel": "Excel",
+    "powerpoint": "PowerPoint",
+    "discord": "Discord",
+    "steam": "Steam",
+    "calculadora": "Calculadora",
+    "bloco de notas": "Bloco de notas",
+    "terminal": "Terminal",
+    "configuracoes": "Configurações",
+    "gerenciador de tarefas": "Gerenciador de Tarefas",
+    "explorador": "Explorador de Arquivos",
+    "arquivos": "Explorador de Arquivos",
+    "claude": "Claude"
+  },
+
+  "sites": {
+    "youtube": "https://www.youtube.com",
+    "gmail": "https://mail.google.com",
+    "email": "https://mail.google.com",
+    "outlook": "https://outlook.live.com",
+    "instagram": "https://www.instagram.com",
+    "google drive": "https://drive.google.com",
+    "drive": "https://drive.google.com",
+    "agenda": "https://calendar.google.com",
+    "notion": "https://www.notion.so",
+    "claude ponto ai": "https://claude.ai",
+    "chatgpt": "https://chatgpt.com",
+    "tradutor": "https://translate.google.com",
+    "mapas": "https://maps.google.com",
+    "netflix": "https://www.netflix.com"
+  },
+
+  "pastas": {
+    "downloads": "%USERPROFILE%\\Downloads",
+    "documentos": "%USERPROFILE%\\Documents",
+    "area de trabalho": "%USERPROFILE%\\Desktop",
+    "imagens": "%USERPROFILE%\\Pictures",
+    "musicas": "%USERPROFILE%\\Music"
+  }
+}
